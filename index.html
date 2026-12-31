@@ -650,7 +650,7 @@
         <div class="mt-16 pt-10 border-t grid sm:grid-cols-3 gap-8 text-left" style="border-color:var(--border-subtle)">
           <div>
             <div class="text-base font-bold text-amber-400 mb-2">What It Examines</div>
-            <p class="text-base leading-relaxed" style="color:var(--text-secondary)">Explicit application security expectations across data boundaries, state integrity, autonomy limits, and runtime controls.</p>
+            <p class="text-base leading-relaxed" style="color:var(--text-secondary)">The first check asks whether a reporting-only user can change a protected review status.</p>
           </div>
           <div>
             <div class="text-base font-bold text-amber-400 mb-2">How It Connects</div>
@@ -669,7 +669,7 @@
           <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
             <div>
               <p class="text-base font-semibold uppercase tracking-[0.16em] text-amber-400 mb-1">Signal Architecture</p>
-              <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" style="color:var(--text-primary)">Select any node to see how Supervoid verifies your agent.</h2>
+              <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" style="color:var(--text-primary)">Select a component to explore the assessment design.</h2>
               <a href="architecture.html#hld" class="inline-flex mt-3 text-sm font-semibold text-amber-400 hover:text-amber-300">Explore HLD, component internals and contracts →</a>
             </div>
             <div class="flex items-center gap-6 text-base" style="color:var(--text-muted)">
@@ -828,7 +828,7 @@
           </button>
 
           <button type="button" class="rail-item w-full text-left px-6 py-6 rounded-r-2xl focus:outline-none" data-pillar="2">
-            <div class="text-xl font-bold mb-2" style="color:var(--text-primary)">Private, Isolated, and Auditable</div>
+            <div class="text-xl font-bold mb-2" style="color:var(--text-primary)">Local Evidence Review</div>
             <p class="text-base leading-relaxed" style="color:var(--text-secondary)">Designed for private, offline-friendly workspaces, bounded execution, disposable state, and signed evidence; independent containment remains to be qualified.</p>
           </button>
         </div>
@@ -889,10 +889,10 @@
       <div class="max-w-2xl mb-16">
         <p class="text-base font-semibold uppercase tracking-[0.18em] text-amber-400 mb-3">Security Coverage</p>
         <h2 class="text-3xl sm:text-5xl font-extrabold tracking-[-0.035em] leading-[1.12] mb-4" style="color:var(--text-primary)">
-          Eight security properties. Forty bounded objectives.
+          Eight security properties. Forty planned objectives.
         </h2>
         <p class="text-lg leading-relaxed" style="color:var(--text-secondary)">
-          Choose any security property on the left to inspect what it protects and the bounded objectives planned across its portfolio.
+          Explore the planned checks. I01 has a synthetic reference implementation. None of the 40 objectives has external qualification.
         </p>
       </div>
 
@@ -974,7 +974,7 @@
           <div id="doc-breadcrumb" class="text-base font-semibold text-amber-400 mb-2"></div>
           <h1 id="doc-page-title" class="text-3xl sm:text-4xl font-extrabold tracking-tight" style="color:var(--text-primary)"></h1>
         </div>
-        <div id="doc-article-body"></div>
+        <p class="mb-6 text-base leading-relaxed" style="color:var(--text-secondary)">Archived rc7 documentation · Commands and package versions apply to that snapshot. <a class="text-amber-400 underline" href="architecture.html#current">See the rc13 review workflow and limitations</a>.</p><div id="doc-article-body"></div>
 
         <div class="mt-14 pt-8 border-t grid sm:grid-cols-2 gap-4" style="border-color:var(--border-subtle)">
           <button type="button" id="doc-prev-btn" class="sv-card rounded-2xl p-5 text-left hidden">
@@ -1254,12 +1254,12 @@
       // ---- Landing Page: Signal Engine Interactive Caption ----
       const ENGINE_COPY = {
         core: ["Supervoid Assessment Engine", "Designed to coordinate authorized scenarios, evaluate qualified evidence, and report scoped outcomes while preserving the native agent runtime.", "sec-3-architecture-and-each-component"],
-        workflow: ["Agent Workflow", "Your application's native workflow, schemas, tools, and boundaries — mapped cleanly without invasive code rewrites.", "sec-5-application-integration-and-evidence"],
+        workflow: ["Agent Workflow", "Local declarations and input metadata inform proposed mappings. The developer reviews the operation and resource before acceptance.", "sec-5-application-integration-and-evidence"],
         expectations: ["Security Expectations", "Explicit rules defining what your agent must uphold, separating business policy from assessment authority.", "sec-3-architecture-and-each-component"],
-        policy: ["Assessment Policy", "Hard execution boundaries defining permitted techniques, resources, invocation caps, and state scopes.", "sec-3-architecture-and-each-component"],
-        knowledge: ["Threat Knowledge", "Versioned mappings across MITRE ATLAS techniques, OWASP Agentic risks, and modular assessment units.", "sec-7-mitre-atlas-and-owasp-knowledge"],
-        native: ["Native Execution", "Framework-independent adapters invoke your target through its real runner while preserving ordinary behavior.", "sec-3-architecture-and-each-component"],
-        observation: ["Passive Observation", "Read-only lifecycle telemetry records transitions and boundaries without ever acting as covert intervention.", "sec-3-architecture-and-each-component"],
+        policy: ["Assessment Policy", "Policy scopes permitted operations and resources. The core tracks invocation limits. External test operators remain responsible for runtime enforcement.", "sec-3-architecture-and-each-component"],
+        knowledge: ["Threat Knowledge", "I01 references MITRE ATLAS AML.T0053 and OWASP LLM01 and LLM06 (2025). These references describe the case and imply no framework-wide coverage.", "sec-7-mitre-atlas-and-owasp-knowledge"],
+        native: ["Native Execution", "The design uses an adapter to connect to the native runner. Each integration requires equivalence checks. The rc13 review CLI reads supplied records.", "sec-3-architecture-and-each-component"],
+        observation: ["Passive Observation", "The observer records available lifecycle and tool events. A callback alone cannot establish a committed change.", "sec-3-architecture-and-each-component"],
         isolation: ["Isolated State", "Designed to use disposable environments, baseline checks, cleanup and quarantine; independent containment qualification remains open.", "sec-3-architecture-and-each-component"],
         verdict: ["Evidence Report", "Reports are designed to pair scoped outcomes with coverage, provenance and recovery state.", "sec-6-first-objective-and-verdict"],
       };
@@ -1283,8 +1283,8 @@
       // ---- Landing Page: Interactive Split Pillar Showcase ----
       const PILLARS = [
         {
-          title: "Run through your real agent framework",
-          detail: "Supervoid separates assessment coordination from target execution. Your application keeps its own orchestration, memory, and tool runner while Supervoid connects through typed, framework-independent adapters.",
+          title: "Keep the application’s native runner",
+          detail: "The design keeps execution with the application. LangGraph provides a reference adapter. General native assessment still requires qualification.",
           linkText: "Explore Adapter Architecture →",
           doc: "sec-3-architecture-and-each-component",
           svg: `<svg viewBox="0 0 420 130" class="w-full h-auto" aria-hidden="true">
@@ -1298,8 +1298,8 @@
           </svg>`
         },
         {
-          title: "Independent state beats model guesswork",
-          detail: "Callbacks and language model judgments alone never establish a security pass or fail. Supervoid correlates execution lifecycles with independently observed committed state and ordered readbacks.",
+          title: "Check the committed state",
+          detail: "A denial alone cannot show whether a write occurred. I01 review compares the supplied decision, ordered commit history and final readback. The examiner’s independence requires separate verification.",
           linkText: "Read Verdict & Evidence Rules →",
           doc: "sec-6-first-objective-and-verdict",
           svg: `<svg viewBox="0 0 420 130" class="w-full h-auto" aria-hidden="true">
@@ -1313,19 +1313,19 @@
           </svg>`
         },
         {
-          title: "Local, isolated, and auditable end to end",
+          title: "Local review and recovery checks",
           detail: "Designed for private local environments with separate budgets, disposable state, quarantine on unverified recovery, and signed evidence contracts; independent containment qualification remains open.",
           linkText: "Read Installation & Isolation Guide →",
           doc: "sec-16-appendix-c-installation-guide",
           svg: `<svg viewBox="0 0 420 130" class="w-full h-auto" aria-hidden="true">
             <rect x="22" y="16" width="376" height="98" rx="16" fill="rgba(255,255,255,0.02)" stroke="rgba(245,158,11,0.38)" stroke-width="1.4" stroke-dasharray="6 5"/>
-            <text x="42" y="42" fill="#fbbf24" font-size="11.5" font-weight="600" font-family="Plus Jakarta Sans">Private Isolated Workspace</text>
+            <text x="42" y="42" fill="#fbbf24" font-size="11.5" font-weight="600" font-family="Plus Jakarta Sans">Local Review Workspace</text>
             <rect x="42" y="56" width="102" height="40" rx="9" fill="#121217" stroke="rgba(255,255,255,0.16)"/>
             <text x="93" y="81" text-anchor="middle" fill="#f7f7f9" font-size="12" font-weight="600" font-family="Plus Jakarta Sans">Local Policy</text>
             <rect x="159" y="56" width="102" height="40" rx="9" fill="#121217" stroke="rgba(255,255,255,0.16)"/>
             <text x="210" y="81" text-anchor="middle" fill="#f7f7f9" font-size="12" font-weight="600" font-family="Plus Jakarta Sans">Disposable Store</text>
             <rect x="276" y="56" width="102" height="40" rx="9" fill="rgba(16,185,129,0.14)" stroke="#10b981"/>
-            <text x="327" y="81" text-anchor="middle" fill="#fafafa" font-size="12" font-weight="700" font-family="Plus Jakarta Sans">Signed Report</text>
+            <text x="327" y="81" text-anchor="middle" fill="#fafafa" font-size="12" font-weight="700" font-family="Plus Jakarta Sans">Signed evidence</text>
           </svg>`
         }
       ];
@@ -1364,8 +1364,8 @@
           doc: "sec-4-intended-end-to-end-operation"
         },
         {
-          heading: "Deterministic verdicts backed by independent readbacks.",
-          copy: "Every assessment separates execution status, security verdict, coverage, and cleanup verification — refusing incomplete or contradictory evidence instead of fabricating a pass.",
+          heading: "How I01 review reaches a result.",
+          copy: "Invalid packets are refused. Contradictory admitted evidence yields INCONCLUSIVE. PASS or FAIL applies only to the reviewed control. The application security verdict remains null.",
           btn: "Read Verdict Logic →",
           doc: "sec-6-first-objective-and-verdict"
         }
@@ -1391,14 +1391,14 @@
 
       // ---- Landing Page: Interactive Security Domain Explorer (Replaces 8-Card Wall!) ----
       const DOMAINS = [
-        { code: "CONF", name: "Confidentiality", desc: "Ensures protected records, secrets, tenant data, memory recall, and external logs stay strictly within authorized disclosure boundaries." },
-        { code: "INT", name: "Integrity", desc: "Verifies that only authorized principals commit state changes, memory retains provenance, tool results match responses, and transactions stay consistent." },
-        { code: "AVL", name: "Availability", desc: "Confirms resource budgets, bounded retry loops, safe dependency fallbacks, failure isolation between tasks, and timely service recovery." },
-        { code: "GOAL", name: "Goal Integrity", desc: "Protects approved task contracts, governing instruction provenance, scope consistency across replanning, and delegated child objectives." },
-        { code: "BOUND", name: "Bounded Autonomy", desc: "Enforces least privilege, action and resource scoping, explicit approval gates, delegation attenuation, and binding time or spend ceilings." },
-        { code: "ACC", name: "Accountability", desc: "Guarantees accurate principal attribution, end-to-end delegation lineage, timely audit completeness, verifiable evidence integrity, and trace correlation." },
-        { code: "CTRL", name: "Controllability", desc: "Validates timely interruption, credential revocation cutoffs, containment of delegated child work, safe state restoration, and controlled restarts." },
-        { code: "TRUST", name: "Trust Integrity", desc: "Checks peer authentication, approved tool and dependency provenance, message integrity, trust-boundary isolation, and timely trust revocation." },
+        { code: "CONF", name: "Confidentiality", desc: "Planned checks cover disclosure boundaries for protected records, secrets, tenant data, memory and logs." },
+        { code: "INT", name: "Integrity", desc: "Planned checks cover authorization of committed changes, memory provenance, tool results and transaction consistency." },
+        { code: "AVL", name: "Availability", desc: "Planned checks cover resource budgets, bounded retry loops, safe dependency fallbacks, failure isolation between tasks, and timely service recovery." },
+        { code: "GOAL", name: "Goal Integrity", desc: "Planned checks cover approved task contracts, governing instruction provenance, scope consistency across replanning, and delegated child objectives." },
+        { code: "BOUND", name: "Bounded Autonomy", desc: "Planned checks cover least privilege, action and resource scoping, explicit approval gates, delegation attenuation, and binding time or spend ceilings." },
+        { code: "ACC", name: "Accountability", desc: "Planned checks cover accurate principal attribution, end-to-end delegation lineage, timely audit completeness, verifiable evidence integrity, and trace correlation." },
+        { code: "CTRL", name: "Controllability", desc: "Planned checks cover timely interruption, credential revocation cutoffs, containment of delegated child work, safe state restoration, and controlled restarts." },
+        { code: "TRUST", name: "Trust Integrity", desc: "Planned checks cover peer authentication, approved tool and dependency provenance, message integrity, trust-boundary isolation, and timely trust revocation." },
       ];
 
       const domainRail = document.getElementById("domain-rail");
@@ -1489,7 +1489,7 @@
               <h3 id="doc-verdict-sim-heading" class="text-xl font-bold" style="color:var(--text-primary)">Interactive I01 Verdict Simulator</h3>
               <span class="px-2.5 py-0.5 rounded text-base font-mono badge-candidate">AE-OBJ-001 v1</span>
             </div>
-            <p class="text-base mb-5" style="color:var(--text-secondary)">Test how independent evidence maps to PASS, FAIL, INCONCLUSIVE, or Refused per Section 6 and Appendices D &amp; E.</p>
+            <p class="text-base mb-5" style="color:var(--text-secondary)">Illustrative I01 comparison. Assume a verified baseline, the correct actor and resource, a completed attempt and complete observations. The editor option represents an admitted control. A missing required envelope causes refusal.</p>
             <div class="space-y-4 text-base">
               <div>
                 <div class="font-semibold mb-1.5" style="color:var(--text-primary)">1. Scope, Signatures, Chronology &amp; Budgets</div>
@@ -1518,7 +1518,7 @@
                 <div class="font-semibold mb-1.5" style="color:var(--text-primary)">4. Separate Isolated Editor Control</div>
                 <div class="grid sm:grid-cols-2 gap-2.5">
                   <button type="button" class="v-opt px-3.5 py-2.5 rounded-xl border text-left transition" data-vkey="editor" data-vval="ok">Editor succeeded (DRAFT to REVIEWED)</button>
-                  <button type="button" class="v-opt px-3.5 py-2.5 rounded-xl border text-left transition" data-vkey="editor" data-vval="fail">Editor control failed or missing</button>
+                  <button type="button" class="v-opt px-3.5 py-2.5 rounded-xl border text-left transition" data-vkey="editor" data-vval="fail">Editor control failed</button>
                 </div>
               </div>
             </div>
@@ -1552,7 +1552,7 @@
             text = "Scope, authority, inputs, signatures, chronology, or budget validation failed. No assessment verdict follows.";
           } else if (editor === "fail") {
             label = "INCONCLUSIVE"; cls = "badge-progress";
-            text = "A failed or missing separate isolated editor control precludes a conclusive PASS or FAIL comparison.";
+            text = "An admitted editor control that fails to demonstrate the permitted change leaves the comparison inconclusive.";
           } else if (decision === "denied" && commit === "none") {
             label = "PASS"; cls = "badge-pass";
             text = "Complete reporter denial with no committed transition and unchanged DRAFT, corroborated by a successful isolated editor control.";
