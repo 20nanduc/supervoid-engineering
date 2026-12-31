@@ -574,8 +574,9 @@
           <span class="font-bold tracking-[-0.03em] text-lg" style="color:var(--text-primary)">Supervoid</span>
         </button>
 
-        <nav class="hidden lg:flex items-center gap-1" aria-label="Primary">
+        <nav class="hidden xl:flex items-center gap-1" aria-label="Primary">
           <button type="button" data-view="home" class="nav-tab ui-nav-link">Home</button>
+          <a href="architecture.html" class="ui-nav-link">Architecture</a>
           <button type="button" data-view="docs" class="nav-tab ui-nav-link">Documentation</button>
           <button type="button" data-view="roadmap" class="nav-tab ui-nav-link">Security Objectives</button>
           <button type="button" data-view="tracker" class="nav-tab ui-nav-link">Requirements Register</button>
@@ -583,7 +584,7 @@
       </div>
 
       <div class="flex items-center gap-2">
-        <button type="button" id="open-search-btn" class="ui-cmd-trigger sm:min-w-[230px]" aria-label="Search documentation">
+        <button type="button" id="open-search-btn" class="ui-cmd-trigger sm:min-w-[180px]" aria-label="Search documentation">
           <span class="inline-flex items-center gap-2.5">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <span class="hidden sm:inline">Search docs...</span>
@@ -597,14 +598,15 @@
           <svg id="theme-icon-moon" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         </button>
 
-        <button type="button" id="mobile-menu-btn" class="lg:hidden ui-btn ui-btn-outline h-10 w-10 p-0" aria-label="Open menu">
+        <button type="button" id="mobile-menu-btn" class="xl:hidden ui-btn ui-btn-outline h-10 w-10 p-0" aria-label="Open menu">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 17h16"/></svg>
         </button>
       </div>
     </div>
 
-    <div id="mobile-nav-drawer" class="hidden lg:hidden border-t px-4 py-3 space-y-1 shadow-xl" style="border-color:var(--border-subtle); background:var(--bg-elevated)">
+    <div id="mobile-nav-drawer" class="hidden xl:hidden border-t px-4 py-3 space-y-1 shadow-xl" style="border-color:var(--border-subtle); background:var(--bg-elevated)">
       <button type="button" data-view="home" class="nav-tab-mobile block w-full text-left px-3.5 py-2.5 rounded-md text-base font-medium transition-colors">Home</button>
+      <a href="architecture.html" class="block w-full text-left px-3.5 py-2.5 rounded-md text-base font-medium transition-colors" style="color:var(--text-muted)">Architecture</a>
       <button type="button" data-view="docs" class="nav-tab-mobile block w-full text-left px-3.5 py-2.5 rounded-md text-base font-medium transition-colors">Documentation</button>
       <button type="button" data-view="roadmap" class="nav-tab-mobile block w-full text-left px-3.5 py-2.5 rounded-md text-base font-medium transition-colors">Security Objectives</button>
       <button type="button" data-view="tracker" class="nav-tab-mobile block w-full text-left px-3.5 py-2.5 rounded-md text-base font-medium transition-colors">Requirements Register</button>
@@ -637,6 +639,7 @@
           <button type="button" data-view-jump="roadmap" class="ui-btn ui-btn-outline h-12 px-7">
             Explore Security Objectives
           </button>
+          <a href="architecture.html" class="ui-btn ui-btn-outline h-12 px-7">Architecture Guide →</a>
         </div>
 
         <p class="mt-8 text-sm leading-relaxed max-w-2xl mx-auto" style="color:var(--text-secondary)">\n          Current candidate: synthetic review-status lab and evidence review. Native agent assessment is not yet enabled or independently qualified.\n        </p>\n\n        <!-- 5-Second Product Comprehension Strip (Zero Cards, Pure Scannable Hierarchy) -->
@@ -663,6 +666,7 @@
             <div>
               <p class="text-base font-semibold uppercase tracking-[0.16em] text-amber-400 mb-1">Signal Architecture</p>
               <h2 class="text-2xl sm:text-3xl font-bold tracking-tight" style="color:var(--text-primary)">Select any node to see how Supervoid verifies your agent.</h2>
+              <a href="architecture.html#hld" class="inline-flex mt-3 text-sm font-semibold text-amber-400 hover:text-amber-300">Explore HLD, component internals and contracts →</a>
             </div>
             <div class="flex items-center gap-6 text-base" style="color:var(--text-muted)">
               <span class="inline-flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Assessment Inputs</span>
@@ -1085,6 +1089,7 @@
     <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-base" style="color:var(--text-muted)">
       <div class="font-bold" style="color:var(--text-primary)">Supervoid</div>
       <div class="flex flex-wrap items-center gap-7">
+        <a href="architecture.html" class="hover:text-amber-400 transition">Architecture</a>
         <button type="button" data-open-doc="getting-started-welcome" class="hover:text-amber-400 transition">Documentation</button>
         <button type="button" data-view-jump="roadmap" class="hover:text-amber-400 transition">Security Objectives</button>
         <button type="button" data-view-jump="tracker" class="hover:text-amber-400 transition">Requirements Register</button>
